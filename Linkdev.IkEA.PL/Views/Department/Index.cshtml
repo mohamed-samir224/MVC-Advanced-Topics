@@ -1,0 +1,107 @@
+﻿@model IEnumerable<DepartmentDTOs>
+@{
+    ViewData["Title"] = "Departments";
+    ViewBag.Na = "Edit";
+}
+
+
+
+@{
+    if (!string.IsNullOrEmpty(TempData["Message"] as string))
+    {
+        <div role="alert" aria-live="assertive" aria-atomic="true" class="toast show" data-bs-autohide="false">
+            <div class="toast-header">
+                <strong class="me-auto">Note</strong>
+                <small>@DateTime.UtcNow</small>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                @TempData["Message"]
+            </div>
+        </div>
+    }
+}
+
+<h1>Departments</h1>
+<a  asp-action="Create" class="btn btn-primary">Create New Department</a>
+<br/>
+@if (Model != null &&  Model.Count() > 0) 
+{ 
+
+    <Table class="table table-striped table-hover mt-4">
+    <thead class="text-center">
+        <tr>
+            <th>@Html.DisplayNameFor(D =>D.Code)         </th>
+            <th>@Html.DisplayNameFor(D => D.Name)        </th>
+            <th>@Html.DisplayNameFor(D => D.Description) </th>
+            <th>@Html.DisplayNameFor(D => D.CreationDate)</th>
+            <th>Detailes                                 </th>
+            <th>Edit                                     </th>
+            <th>Delete                                   </th>
+        </tr>
+
+        </thead>
+
+        <tbody class="col-2 text-center flex-column">
+            @foreach (var department in Model)
+            {
+                <tr>
+                <td>@department.Code        </td>
+                <td>@department.Name        </td>
+                <td>@department.Description </td>
+                <td>@department.CreationDate</td>
+                   <partial name="_ButtonsPartial" model="@department.Id" /> 
+                    <td>
+                        <a asp-action="Delete"  asp-route-id="@department.Id" class="btn btn-danger" >
+
+                            <i class="fas fa-trash"></i>Delete
+
+                        </a>
+                        
+                    </td>
+                </tr>
+                        @* <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#DeleteModal">
+                            <i class="fas fa-trash"></i>Delete
+                         </button>
+                   
+
+
+                
+                <div class="modal fade" id="DeleteModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Deleting</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cancel"></button>
+                            </div>
+                            <div class="modal-body">
+                                !!R U Sure 2 Delete Dept!!
+                            </div>
+                            <div class="modal-footer">
+                                <form asp-action="Delete" asp-route-Id="@department.Id"  class="p-1 mt-2">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                    <button type="submit" class="btn btn-danger">Delete</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div> *@
+            
+            }
+           
+
+    </tbody>
+
+  </Table> 
+}
+else 
+{
+<div class="alert alert-info">
+
+    <h3>there is no dept</h3>
+</div>
+}
+
+
+
+

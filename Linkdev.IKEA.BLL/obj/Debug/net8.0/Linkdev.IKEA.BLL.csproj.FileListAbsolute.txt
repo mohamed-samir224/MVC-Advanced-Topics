@@ -1,0 +1,15 @@
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\bin\Debug\net8.0\Linkdev.IKEA.BLL.deps.json
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\bin\Debug\net8.0\Linkdev.IKEA.BLL.dll
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\bin\Debug\net8.0\Linkdev.IKEA.BLL.pdb
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\bin\Debug\net8.0\Linkdev.IKEA.DAL.dll
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\bin\Debug\net8.0\Linkdev.IKEA.DAL.pdb
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev.IKEA.BLL.csproj.AssemblyReference.cache
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev.IKEA.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev.IKEA.BLL.AssemblyInfoInputs.cache
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev.IKEA.BLL.AssemblyInfo.cs
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev.IKEA.BLL.csproj.CoreCompileInputs.cache
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev..3F3EEF5F.Up2Date
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev.IKEA.BLL.dll
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\refint\Linkdev.IKEA.BLL.dll
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\Linkdev.IKEA.BLL.pdb
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.BLL\obj\Debug\net8.0\ref\Linkdev.IKEA.BLL.dll

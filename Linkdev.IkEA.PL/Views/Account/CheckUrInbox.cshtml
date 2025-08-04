@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "CheckUrInbox";
+    Layout = "~/Views/Shared/AuthLayout.cshtml";
+}
+
+
+<div class="agileits-top">
+    <form asp-action="CheckUrInbox" method="post">
+        <div asp-validation-summary="All"></div>
+        <h1>CheckUrInbox</h1>
+
+    </form>
+    <p> <a asp-action="SignIn">Cancel</a></p>
+</div>
+

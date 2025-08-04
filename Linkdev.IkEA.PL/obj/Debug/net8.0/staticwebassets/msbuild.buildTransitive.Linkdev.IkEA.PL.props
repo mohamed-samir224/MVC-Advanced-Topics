@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Linkdev.IkEA.PL.props" />
+</Project>

@@ -1,0 +1,14 @@
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\bin\Debug\net8.0\Linkdev.IKEA.DAL.deps.json
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\bin\Debug\net8.0\Linkdev.IKEA.DAL.runtimeconfig.json
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\bin\Debug\net8.0\Linkdev.IKEA.DAL.dll
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\bin\Debug\net8.0\Linkdev.IKEA.DAL.pdb
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.csproj.AssemblyReference.cache
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.AssemblyInfoInputs.cache
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.AssemblyInfo.cs
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.csproj.CoreCompileInputs.cache
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.dll
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\refint\Linkdev.IKEA.DAL.dll
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.pdb
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\Linkdev.IKEA.DAL.genruntimeconfig.cache
+C:\Users\DELL 5540\source\repos\Linkdev.IkEA.PL\Linkdev.IKEA.DAL\obj\Debug\net8.0\ref\Linkdev.IKEA.DAL.dll

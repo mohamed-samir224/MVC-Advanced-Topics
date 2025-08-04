@@ -1,0 +1,111 @@
+﻿@* 
+@model CreatedEmployeeDTOs
+@inject IDepartmentService departmentService
+
+@{
+    var Departments = new SelectList(/* ViewData["Departments"] as IEnumerable<DepartmentDTOs> */departmentService.GetAllDepts(), nameof(DepartmentDTOs.Id), nameof(DepartmentDTOs.Name));
+}
+
+<div>
+        <div asp-validation-summary="All"></div>
+
+            <div class=" form-group mb-2 col-6">
+                <label class="form-label" asp-for="Name"></label>
+                <input class=" form-control" asp-for="Name">
+                <span asp-validation-for="Name" class="text-center"></span>
+            </div>
+
+            <br />
+
+            <div class=" form-group mb-2 col-6">
+                <label class="form-label" asp-for="Age"></label>
+                <input class=" form-control" asp-for="Age">
+                <span asp-validation-for="Age" class="text-center"></span>
+            </div>
+
+
+            <div class=" form-group mb-2 col-6">
+                <label class="form-label" asp-for="Address"></label>
+            <input class=" form-control" asp-for="Address">
+            <span asp-validation-for="Address" class="text-center"></span>
+            </div>
+
+            <div class=" form-group mb-2 col-6">
+                <label class="form-label" asp-for="Salary"></label>
+                <input class=" form-control" asp-for="Salary">
+                <span asp-validation-for="Salary" class="text-center"></span>
+            </div>
+
+            <div class=" form-group mb-2 col-6">
+                <label class="form-label" asp-for="Email"></label>
+                <input class=" form-control" asp-for="Email" type="email">
+                <span asp-validation-for="Email" class="text-center"></span>
+            </div>
+
+            <div class=" form-group mb-2 col-6">
+                <label class="form-label" asp-for="PhoneNumber"></label>
+                <input class=" form-control" asp-for="PhoneNumber">
+                <span asp-validation-for="PhoneNumber" class="text-center"></span>
+            </div>
+
+
+            <div class=" form-group mb-2 col-6">
+                <label class="form-label" asp-for="HiringDate"></label>
+                <input class=" form-control" asp-for="HiringDate" type="date">
+                <span asp-validation-for="HiringDate" class="text-center"></span>
+            </div>
+
+
+            <div class="form-group col-6">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" asp-for="IsActive">
+                    <label class="form-check-label" for="IsActive"> Is Active </label>
+                </div>
+            </div>
+
+
+            <div class="form-group col-6">
+                <lable asp-for="DepartmentId"></lable>
+                <select asp-for="DepartmentId" asp-items="@Departments">
+                    <option value="@null">choose..</option>
+
+
+                </select>
+
+            </div>
+<br />
+            <div class="form-group col-6">
+                <lable asp-for="Gender"></lable>
+                <select asp-for="Gender" asp-items="Html.GetEnumSelectList<Gender>()">
+                    <option>choose..</option>
+
+
+                </select>
+
+            </div>
+        <br />
+
+        <div class="form-group col-6">
+            <lable asp-for="EmployeeType"></lable>
+            <select asp-for="EmployeeType" asp-items="Html.GetEnumSelectList<EmployeeType>()">
+                <option>choose..</option>
+
+
+            </select>
+
+        </div>
+</div>
+
+   
+
+ *@
+
+
+
+ @model IEnumerable<EmployeeDTOs>
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>@item.Name</li>
+    }
+</ul>

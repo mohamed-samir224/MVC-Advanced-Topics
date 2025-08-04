@@ -1,0 +1,26 @@
+﻿@model SignUpViewModel
+@{
+    ViewData["Title"] = "SignUp";
+    Layout = "~/Views/Shared/AuthLayout.cshtml";
+}
+
+<div class="agileits-top">
+	<form asp-action="SignUp">
+		<div asp-validation-summary="ModelOnly"></div>
+
+		<input class="text" asp-for="UserName" placeholder="Username" required="">
+		<input class="text email" asp-for="Email" type="email" placeholder="Email" required="">
+		<input class="text"  asp-for="Password" type="password" placeholder="Password" required="">
+		<input class="text w3lpass" asp-for="ConfirmPassword" type="password" placeholder="Confirm Password" required="">
+		<div class="wthree-text">
+			<label class="anim">
+				<input asp-for="IsAgree" type="checkbox" class="checkbox">
+				<span>I Agree To The Terms & Conditions</span>
+			</label>
+			<div class="clear"> </div>
+		</div>
+		<input type="submit" value="SIGNUP">
+	</form>
+	<p>Do U have an Account? <a asp-action="SignIn"> Login Now!</a></p>
+</div>
+

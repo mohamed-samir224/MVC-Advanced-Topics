@@ -1,0 +1,28 @@
+﻿@model DepartmentEditViewModel
+@{
+    ViewData["Title"] = "Create";
+    ViewBag.Action = "Create";
+}
+
+<div class="row justify-content-center align-items-center flex-column">
+    <h2 class="col-7 ">Create New Department</h2>
+
+    <form asp-action="Create" method="post" class="col-7 ">
+     <partial name="\Partial\CreateEditDepartmentPartialVW.cshtml" />
+     
+    <div class="col-7">
+        <input type="submit" value="Create" class="btn btn-primary" />
+        <a asp-action="Index">Back To List</a>
+    </div>
+    </form>
+    
+</div>
+
+
+
+@section ValidationsScripts
+{
+
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}

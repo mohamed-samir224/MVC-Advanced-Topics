@@ -1,0 +1,56 @@
+﻿@model UpdatedDepartmentDTOs
+@{
+    ViewData["Title"] = "Edit";
+    ViewBag.Action = "Edit";
+
+}
+@* <div class="row justify-content-center align-items-center flex-column"> *@
+   <h1 class="col-7">Edit Department</h1>
+
+
+<form asp-action="Edit" method="post" class="col-7 ">
+
+
+    @* <partial name="\Partial\CreateEditDepartmentPartialVW.cshtml" /> *@
+
+        <div>
+
+            <div asp-validation-summary="All"></div>
+
+            <div class="form-group mb-2 col-6">
+                <label class="col-form-label" asp-for="Code"></label>
+                <input class=" form-control" asp-for="Code">
+                <span asp-validation-for="Code" class="text-danger"></span>
+            </div>
+
+            <div class=" form-group mb-2 col-6">
+                <label class="col-form-label" asp-for="Name"></label>
+                <input class=" form-control" asp-for="Name">
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class=" form-group mb-2 col-6">
+                <label class="col-form-label" asp-for="Description"></label>
+                <textarea class=" form-control" asp-for="Description"><</textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class=" form-group mb-2   col-6">
+                <label class="col-form-label" asp-for="CreationDate"></label>
+                <input type="date" asp-for="CreationDate">
+                <span asp-validation-for="CreationDate" class="text-danger"></span>
+            </div>
+
+        <div class=" form-group mb-2 col-6">
+            <input type="submit" value="Save" class="btn btn-primary" />
+            <a asp-action="Index">Back To List</a>
+        </div>
+       </div>    
+</form>
+@* </div> *@
+
+
+@section ValidationsScripts
+{ <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}

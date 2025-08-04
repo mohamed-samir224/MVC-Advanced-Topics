@@ -1,0 +1,121 @@
+﻿@model CreatedEmployeeDTOs
+@inject IDepartmentService departmentService
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Action = "Create";
+    var Departments = new SelectList(/* ViewData["Departments"] as IEnumerable<DepartmentDTOs>  */ departmentService?.GetAllDepts(), nameof(DepartmentDTOs.Id), nameof(DepartmentDTOs.Name));
+}
+<div class="row justify-content-center align-items-center flex-column">
+    <h2 class="col-7 ">Create New Employee</h2>
+
+
+    <form asp-action="Create" method="post" class="col-7 " enctype="multipart/form-data">
+        <div asp-validation-summary="All"></div>
+
+        <div class=" form-group mb-2 col-6">
+            <label class="form-label" asp-for="Name"></label>
+            <input class=" form-control" asp-for="Name">
+            <span asp-validation-for="Name" class="text-center"></span>
+        </div>
+
+        <div class="form-group mb-2 col-6">
+            <label class="col-form-label" asp-for="Age"></label>
+            <input class=" form-control" asp-for="Age">
+            <span asp-validation-for="Age" class="text-center"></span>
+        </div>
+
+        <div class=" form-group mb-2 col-6">
+            <label class="col-form-label" asp-for="Address"></label>
+            <input asp-for="Address" class="form-control" />
+            <span asp-validation-for="Address" class="text-center"></span>
+        </div>
+
+
+
+        <div class=" form-group mb-2 col-6">
+            <label class="col-form-label" asp-for="Salary"></label>
+            <input asp-for="Salary" class="form-control" />
+            <span asp-validation-for="Salary" class="text-danger"></span>
+        </div>
+
+        <div class=" form-group mb-2 col-6">
+            <label class="col-form-label" asp-for="Email"></label>
+            <input asp-for="Email" class="form-control" type="email" />
+            <span asp-validation-for="Email" class="text-center"></span>
+        </div>
+
+        <div class=" form-group mb-2 col-6">
+            <label class="form-label" asp-for="PhoneNumber"></label>
+            <input class=" form-control" asp-for="PhoneNumber">
+            <span asp-validation-for="PhoneNumber" class="text-center"></span>
+        </div>
+
+
+        <div class=" form-group mb-2 col-6">
+            <label class="col-form-label" asp-for="HiringDate"></label>
+            <input asp-for="HiringDate" class="form-control" type="date" />
+            <span asp-validation-for="HiringDate" class="text-center"></span>
+        </div>
+
+
+        <div class=" form-group mb-2 col-6">
+            <label class="col-form-label" asp-for="Image"></label>
+            <input asp-for="Image" class="form-control" type="file" />
+        </div>
+
+
+        <div class="form-group col-6">
+            <lable asp-for="DepartmentId"></lable>
+            <select asp-for="DepartmentId" asp-items="@Departments">
+                <option>choose..</option>
+            </select>
+
+        </div>
+
+
+        <div class="form-group col-6">
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" asp-for="IsActive">
+                <label class="form-check-label" for="IsActive"> Is Active </label>
+            </div>
+        </div>
+
+        <div class="form-group col-6">
+            <lable asp-for="Gender"></lable>
+            <select asp-for="Gender" asp-items="Html.GetEnumSelectList<Gender>()">
+                <option>choose..</option>
+
+
+            </select>
+
+        </div>
+        <br />
+
+        <div class="form-group col-6">
+            <lable asp-for="EmployeeType"></lable>
+            <select asp-for="EmployeeType" asp-items="Html.GetEnumSelectList<EmployeeType>()">
+                <option>choose..</option>
+
+
+            </select>
+
+        </div>
+        <div class="col-7">
+            <input type="submit" value="Create" class=" btn btn-primary mt-2"> |
+            <a asp-action="Index">Back To List</a>
+        </div>
+    </form>
+
+       
+</div>
+
+@section ValidationsScripts
+{
+
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}
+
+
